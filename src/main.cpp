@@ -15,15 +15,15 @@ double trackWidth = 12.5;
 pros::Controller ctrl(pros::E_CONTROLLER_MASTER);
 
 pros::Imu imu(11);
-pros::MotorGroup leftDrive({-15, -4}, pros::MotorGears::blue);
-pros::Motor leftHalf(5, pros::MotorGears::green);
-pros::MotorGroup rightDrive({16, 6}, pros::MotorGears::blue);
-pros::Motor rightHalf(-7, pros::MotorGears::green);
+pros::MotorGroup leftDrive({-7, -19}, pros::MotorGears::blue);
+pros::Motor leftHalf(20, pros::MotorGears::green);
+pros::MotorGroup rightDrive({5, 18}, pros::MotorGears::blue);
+pros::Motor rightHalf(-6, pros::MotorGears::green);
 
 
-pros::Motor toggle(-10, pros::MotorGears::green);
+pros::Motor toggle(-17, pros::MotorGears::green);
 
-pros::MotorGroup cascade({20, -19}, pros::MotorGears::red);
+pros::MotorGroup cascade({16}, pros::MotorGears::red);
 
 
 pros::IMU inertial(20);
